@@ -28,3 +28,6 @@ GEMINI.md
 .python-version
 # Azure Stream Analytics local run output
 stream/LocalRunOutputs/
+
+report/build/
+slides/png/
